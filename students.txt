@@ -1,0 +1,3 @@
+sadhvika,101,CSE
+rushika,102,ECE
+"C:\Program Files\Python310\python.exe" "c:\Users\sadhvika chowdary\OneDrive\Desktop\Student-Management-System\main.py","C:\Program Files\Python310\python.exe" "c:\Users\sadhvika chowdary\OneDrive\Desktop\Student-Management-System\main.py","C:\Program Files\Python310\python.exe" "c:\Users\sadhvika chowdary\OneDrive\Desktop\Student-Management-System\main.py"
